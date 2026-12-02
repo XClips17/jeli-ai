@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101114">
+  <title>JELI AI - Personal Workspace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">J</div>
+      <span>JELI AI</span>
+    </div>
+
+    <button class="new-chat">＋ New Chat</button>
+
+    <div class="menu-label">WORKSPACE</div>
+
+    <nav class="menu">
+      <a class="active">◉ Chat</a>
+      <a>▦ Projects</a>
+      <a>⌘ Artifacts</a>
+      <a>▤ Documents</a>
+      <a>⌕ Research</a>
+      <a>✧ Image Studio</a>
+      <a>♫ Voice Studio</a>
+      <a>▷ Video Studio</a>
+      <a>⚙ AI Agents</a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <a>⚙ Settings</a>
+      <div class="profile">
+        <div class="avatar">J</div>
+        <div>
+          <strong>Personal Account</strong>
+          <small>JELI AI Workspace</small>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <button class="mobile-menu">☰</button>
+      <span>JELI AI Workspace</span>
+      <span class="model-label">AI Workspace</span>
+    </header>
+
+    <section class="welcome">
+      <div class="welcome-icon">✦</div>
+      <h1>What can I help you with?</h1>
+      <p>Your ideas. Your projects. Your AI workspace.</p>
+    </section>
+
+    <section class="chat-area">
+      <div class="suggestions">
+        <button>⌘ Build a website</button>
+        <button>▤ Analyze documents</button>
+        <button>✧ Create something</button>
+        <button>⌕ Research a topic</button>
+      </div>
+
+      <div class="chat-box">
+        <textarea
+          id="chatInput"
+          placeholder="Ask JELI AI anything..."
+          rows="3"
+        ></textarea>
+
+        <div class="chat-actions">
+          <button id="attachButton">＋</button>
+          <span>AI Assistant</span>
+          <button id="sendButton">↑</button>
+        </div>
+      </div>
+
+      <p class="disclaimer">
+        JELI AI can make mistakes. Verify important information.
+      </p>
+    </section>
+
+  </main>
+</div>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
